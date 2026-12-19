@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Model weights
+models_pretrained/
+*.pt
+*.pth
+
+# Generated outputs
+outputs/
+predict_results/
+
+# Mac
+.DS_Store

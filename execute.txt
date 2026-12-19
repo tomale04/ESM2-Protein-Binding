@@ -1,0 +1,8 @@
+To run esm_model.py (cd to 'Project 3'):
+python esm_model.py kinase.fasta outputs protein_family.csv
+
+To run predict.py (cd to 'e2eatp'):
+python predict.py -outfolder ../predict_results -seq_fa ../kinase.fasta --embeddings ../outputs/embeddings_for_predict.pkl
+
+To run analyze.py:
+python analyze.py
